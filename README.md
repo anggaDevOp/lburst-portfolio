@@ -116,11 +116,18 @@ lburst/
 | `POST` | `/api/scan` | Scanner Engine | Memindai isi `Dockerfile` / `.env` dan mengembalikan status `PASS` atau `REJECTED`. |
 
 ### Tampilan Aplikasi (Screenshots)
-*(Lampirkan tangkapan layar aplikasi setelah dijalankan di Docker)*
-* `screenshots/01-dashboard.png` — Dashboard Utama (Brankas & Pemeriksa Keamanan)
-* `screenshots/02-scanner-result.png` — Hasil Pemindaian Celah Keamanan
-* `screenshots/03-database-encrypted.png` — Bukti Enkripsi Data di Database SQLite
-* `screenshots/04-docker-status.png` — Status Layanan Kontainer Berjalan di Docker
+
+**Dashboard Utama** (Brankas & Pemeriksa Keamanan)  
+![Dashboard Utama](screenshots/01-dashboard.png)
+
+**Hasil Pemindaian Celah Keamanan**  
+![Scanner Result](screenshots/02-scanner-result.png)
+
+**Bukti Enkripsi Data di Database SQLite**  
+![Database Terenkripsi](screenshots/03-database-encrypted.png)
+
+**Status Layanan Kontainer di Docker**  
+![Docker Status](screenshots/04-docker-status.png)
 
 ---
 
